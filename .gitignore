@@ -1,0 +1,22 @@
+# Node
+node_modules/
+**/node_modules/
+build/
+*.env.local
+
+# Maven / Java
+**/target/
+**/.mvn/wrapper/maven-wrapper.jar
+*.class
+*.jar
+*.war
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
